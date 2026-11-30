@@ -41,7 +41,7 @@
    align-items: center;
 }
 
-#eliminar-prod :hover {
+.eliminar-prod :hover {
    cursor: pointer;
    color: rgb(234, 0, 0);
 }

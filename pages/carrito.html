@@ -3,7 +3,7 @@
    <head>
       <meta charset="UTF-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Brote - Contacto</title>
+      <title>Brote - Carrito</title>
       <link rel="icon" href="../img/icono-logo-brote-sinfondo.png" />
 
       <link rel="stylesheet" href="../css/style.css" />
@@ -37,33 +37,33 @@
       <main class="contenedor">
          <h1 class="contenedor__h1">Mi Carrito</h1>
 
-         <div class="cards-carrito">
-            <div class="cards">
-               <div class="card">
-                  <div class="card__img">
-                     <img src="../img/planta-producto2.webp" alt="Producto 2" />
-                  </div>
-                  <div class="card__cuerpo">
-                     <div class="card__cuerpo--nom-elim">
-                        <p>Nombre de Producto</p>
-                        <div id="eliminar-prod">
-                           <i class="fa-solid fa-trash fa-lg"></i>
-                        </div>
-                     </div>
-                     <p class="card__cuerpo--precio">$$$$</p>
-                  </div>
+         <div class="cards-carrito" id="cont-cards-carrito">
+            <!-- <div class="card">
+               <div class="card__img">
+                  <img src="../img/planta-producto2.webp" alt="Producto 2" />
                </div>
+               <div class="card__cuerpo">
+                  <div class="card__cuerpo--nom-elim">
+                     <p>Nombre de Producto</p>
+                     <div class="eliminar-prod">
+                        <i class="fa-solid fa-trash fa-lg"></i>
+                     </div>
+                  </div>
+                  <p class="card__cuerpo--precio">$$$$</p>
+               </div>
+            </div> -->
+         </div>
+         <div id="carrito-acciones">
+            <!--  <div class="btn-vaciar">
+               <button class="btn-neutro">Vaciar Carrito</button>
             </div>
+            <hr />
+            <div class="resumen">
+               <p>Total de su compra:</p>
+               <p>$$$$</p>
+            </div>
+            <button class="resumen__btn btn-verde">Comprar Carrito</button> -->
          </div>
-         <div class="btn-vaciar">
-            <button class="btn-neutro">Vaciar Carrito</button>
-         </div>
-         <hr />
-         <div class="resumen">
-            <p>Total de su compra:</p>
-            <p>$$$$</p>
-         </div>
-         <button class="resumen__btn btn-verde">Comprar Carrito</button>
       </main>
 
       <footer>
@@ -110,5 +110,12 @@
             <p>Brote. Todos los Derechos Reservados. 2026</p>
          </div>
       </footer>
+
+      <div class="notificacion">
+         <i class="fa-solid fa-circle-check fa-2xl" style="color: rgb(68, 174, 142)"></i>
+         <p>Mensaje de notificación.</p>
+      </div>
+
+      <script type="module" src="../js/carrito.js"></script>
    </body>
 </html>

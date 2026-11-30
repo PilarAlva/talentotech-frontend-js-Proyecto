@@ -280,3 +280,34 @@ footer hr {
 .footer__legales {
    padding: 20px;
 }
+
+/* --- Notificación flotante --- */
+.notificacion {
+   width: 30%;
+   font-size: small;
+   z-index: 1000;
+   position: fixed;
+   bottom: 20px;
+   right: 20px;
+
+   /* height: 100px; */
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   gap: 10px;
+   padding: 30px;
+
+   background-color: white;
+   border-radius: 20px;
+   box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+
+   transform: translateY(100px);
+   opacity: 0;
+   pointer-events: none;
+}
+
+.notificacion.activa {
+   transform: translateY(0);
+   opacity: 1;
+   pointer-events: auto;
+}

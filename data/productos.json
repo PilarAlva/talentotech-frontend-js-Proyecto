@@ -1,19 +1,19 @@
 [
-   { "id": 1, "title": "Fittonia", "price": 12000, "image": "../img/planta-producto1.webp" },
-   { "id": 2, "title": "Pothus", "price": 16000, "image": "../img/planta-producto2.webp" },
-   { "id": 3, "title": "Spatifilium", "price": 34000, "image": "../img/planta-producto3.webp" },
-   { "id": 4, "title": "Monstera Deliciosa", "price": 58000, "image": "../img/planta-producto4.webp" },
-   { "id": 5, "title": "Hypoestes", "price": 4800, "image": "../img/planta-producto5.webp" },
-   { "id": 6, "title": "Aspidistra", "price": 23000, "image": "../img/planta-producto6.webp" },
-   { "id": 7, "title": "Hiedra Mini", "price": 9800, "image": "../img/planta-producto7.webp" },
-   { "id": 8, "title": "Maceta Cubo Rotomoldeado", "price": 18500, "image": "../img/maceta-producto8.webp" },
-   { "id": 9, "title": "Maceta Jardinera Rotomoldeado", "price": 43000, "image": "../img/maceta-producto9.webp" },
+   { "id": 1, "title": "Fittonia", "price": 12000, "image": "/img/planta-producto1.webp" },
+   { "id": 2, "title": "Pothus", "price": 16000, "image": "/img/planta-producto2.webp" },
+   { "id": 3, "title": "Spatifilium", "price": 34000, "image": "/img/planta-producto3.webp" },
+   { "id": 4, "title": "Monstera Deliciosa", "price": 58000, "image": "/img/planta-producto4.webp" },
+   { "id": 5, "title": "Hypoestes", "price": 4800, "image": "/img/planta-producto5.webp" },
+   { "id": 6, "title": "Aspidistra", "price": 23000, "image": "/img/planta-producto6.webp" },
+   { "id": 7, "title": "Hiedra Mini", "price": 9800, "image": "/img/planta-producto7.webp" },
+   { "id": 8, "title": "Maceta Cubo Rotomoldeado", "price": 18500, "image": "/img/maceta-producto8.webp" },
+   { "id": 9, "title": "Maceta Jardinera Rotomoldeado", "price": 43000, "image": "/img/maceta-producto9.webp" },
    {
       "id": 10,
       "title": "Piramidal Alto Diseños Rotomoldeado",
       "price": 32000,
-      "image": "../img/maceta-producto10.webp"
+      "image": "/img/maceta-producto10.webp"
    },
-   { "id": 11, "title": "Bonsái", "price": 45000, "image": "../img/planta-producto11.webp" },
-   { "id": 12, "title": "Flor de Azúcar", "price": 2800, "image": "../img/planta-producto12.webp" }
+   { "id": 11, "title": "Bonsái", "price": 45000, "image": "/img/planta-producto11.webp" },
+   { "id": 12, "title": "Flor de Azúcar", "price": 2800, "image": "/img/planta-producto12.webp" }
 ]

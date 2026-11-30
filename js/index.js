@@ -29,7 +29,7 @@ const muestraProductos = async () => {
          boton.classList.add('btn-verde');
 
          //2. Asignación de contenido
-         imgProd.src = producto.image;
+         imgProd.src = '.' + producto.image;
          nombreProd.textContent = `${producto.title}`;
          precioProd.textContent = `Precio: $${producto.price}`;
          boton.textContent = 'Agregar al Carrito';

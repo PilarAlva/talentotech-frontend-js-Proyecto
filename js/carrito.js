@@ -35,7 +35,7 @@ const muestraProductosCarrito = () => {
          const divImg = document.createElement('div');
          divImg.classList.add('card__img');
          const img = document.createElement('img');
-         img.src = prod.image;
+         img.src = '..' + prod.image;
          img.alt = prod.title;
 
          const divCuerpo = document.createElement('div');

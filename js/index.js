@@ -21,6 +21,8 @@ const muestraProductos = async () => {
 
          const contCuerpo = document.createElement('div');
          contCuerpo.classList.add('card__cuerpo');
+         const divCuerpoData = document.createElement('div');
+         divCuerpoData.classList.add('card__cuerpo--datos');
          const nombreProd = document.createElement('p');
          const precioProd = document.createElement('p');
          const boton = document.createElement('button');
@@ -36,9 +38,8 @@ const muestraProductos = async () => {
          articulo.appendChild(contImg);
          contImg.appendChild(imgProd);
          articulo.appendChild(contCuerpo);
-         contCuerpo.appendChild(nombreProd);
-         contCuerpo.appendChild(precioProd);
-         contCuerpo.appendChild(boton);
+         divCuerpoData.append(nombreProd, precioProd);
+         contCuerpo.append(divCuerpoData, boton);
          //Agregado al nodo padre
          contenedor.appendChild(articulo);
 

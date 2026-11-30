@@ -7,7 +7,7 @@ const muestraProductos = async () => {
    const contenedor = document.getElementById('cont-cards');
 
    try {
-      const respuesta = await fetch('../data/productos.json');
+      const respuesta = await fetch('./data/productos.json');
       const data = await respuesta.json();
 
       data.forEach((producto) => {
